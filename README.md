@@ -165,7 +165,7 @@ cd <源码所在目录>
   ```
 - 安装 Torch GPU 版本（CUDA 11.8）：
   ```shell
-  pip install torch==2.7.0 torchvision==0.22.0 --index-url https://download.pytorch.org/whl/cu118
+  pip install torch torchvision
   ```
 
 - 安装其他依赖
@@ -176,10 +176,7 @@ cd <源码所在目录>
 - Linux系统还需要安装
 
   ```shell
-  # for cuda 12.x
-  pip install onnxruntime-gpu==1.22.0
-  # for cuda 11.x
-  pip install onnxruntime-gpu==1.20.1 --index-url https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/onnxruntime-cuda-11/pypi/simple/
+  pip install onnxruntime-gpu
   ```
   > 详情见: [Install ONNX Runtime](https://onnxruntime.ai/docs/install/#install-onnx-runtime-gpu-cuda-12x)
 
